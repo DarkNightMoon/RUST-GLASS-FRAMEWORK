@@ -1,0 +1,11 @@
+[package]
+name = "glisse-optics"
+version = "0.1.0"
+edition = "2024"
+description = "Pure-Rust optical core for GLISSE: geometry, bezel refraction, refraction, and lighting. Independent of UI frameworks and Windows APIs."
+license = "MIT"
+authors = ["GLISSE project"]
+
+[dependencies]
+
+[dev-dependencies]

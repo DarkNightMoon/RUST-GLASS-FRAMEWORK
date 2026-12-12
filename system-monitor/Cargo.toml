@@ -1,0 +1,14 @@
+[package]
+name = "system-monitor"
+version = "0.1.0"
+edition = "2024"
+description = "Native Liquid Glass system monitor built on glisse + egui + sysinfo"
+
+[dependencies]
+egui = "0.38"
+glisse = { path = "../glisse" }
+eframe = "0.38"
+sysinfo = "0.34"
+
+[profile.release]
+opt-level = 3

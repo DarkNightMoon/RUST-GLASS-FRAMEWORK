@@ -1,0 +1,15 @@
+[package]
+name = "glisse-renderer"
+version = "0.1.0"
+edition = "2024"
+description = "GLISSE GPU optical renderer: WGSL pipelines for the three Glisse optical profiles, texture management, and compositing. Depends only on glisse-core, glisse-optics, and wgpu."
+license = "MIT"
+authors = ["GLISSE project"]
+
+[dependencies]
+glisse-core = { path = "../glisse-core" }
+glisse-optics = { path = "../glisse-optics" }
+wgpu = "30.0.2"
+bytemuck = "1.25"
+
+[dev-dependencies]

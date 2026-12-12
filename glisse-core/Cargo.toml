@@ -1,0 +1,12 @@
+[package]
+name = "glisse-core"
+version = "0.1.0"
+edition = "2024"
+description = "GLISSE framework core: material, surface, optical profile, geometry, configuration, and public traits. Independent of egui, wgpu, and Windows APIs."
+license = "MIT"
+authors = ["GLISSE project"]
+
+[dependencies]
+glisse-optics = { path = "../glisse-optics" }
+
+[dev-dependencies]

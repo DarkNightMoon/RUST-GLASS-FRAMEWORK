@@ -1,0 +1,18 @@
+[package]
+name = "optical-playground"
+version = "0.1.0"
+edition = "2024"
+description = "GLISSE optical playground — standalone visual testing environment for the WGSL optical renderer."
+license = "MIT"
+authors = ["GLISSE project"]
+
+[dependencies]
+glisse-core = { path = "../../glisse-core" }
+glisse-renderer = { path = "../../glisse-renderer" }
+glisse-optics = { path = "../../glisse-optics" }
+wgpu = "30.0.2"
+winit = "0.30.13"
+futures = "0.3"
+
+[profile.release]
+opt-level = 3
